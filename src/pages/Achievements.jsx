@@ -55,9 +55,32 @@ export default function Achievements() {
       para a continuidade de seu desenvolvimento, incluindo uma bolsa de apoio à inovação e recursos para a evolução do MVP. 
       Desenvolvido de forma colaborativa por uma equipe multidisciplinar das áreas de Engenharia de Software, Direito e Medicina, 
       o Meditrack segue unindo tecnologia e impacto social para promover maior adesão ao tratamento medicamentoso e ampliar o acesso 
-      ao acompanhamento em saúde.
-`
-    }
+      ao acompanhamento em saúde.`
+    },
+    
+    {
+      image: "/photos/Mensão.png",
+      title: "Prêmio Mérito científico",
+      description: "Pelos relevantes serviços prestados em prol da pesquisa, na categoria Programa de Bolsas de Iniciação Tecnológica e Empreendedorismo Criativo (PBITEC).",
+
+      fullDescription: `A MediTrack foi reconhecida com Menção Honrosa no 6º Prêmio Mérito Científico da UniEVANGÉLICA, realizado em 18 de agosto de 2026, 
+      na categoria Programa de Bolsas de Inovação Tecnológica e Empreendedorismo Criativo (PBITEC). A premiação representa o reconhecimento da dedicação, do compromisso e 
+      da excelência da equipe ao longo do desenvolvimento da startup. Formado por integrantes das áreas de Engenharia de Software, Direito e Medicina, o time segue trabalhando 
+      de forma colaborativa para transformar ideias em soluções tecnológicas com impacto social, reforçando o potencial da inovação para contribuir com a pesquisa e a saúde.`
+    },
+
+    {
+      image: "/photos/Pr.png",
+      title: "III Prêmio Schaeffer de Exelência Tecnológica",
+      description: "Duplo reconhecimento no III Prêmio Schaeffer de Excelência Tecnológica pela atuação em empreendedorismo, representando a UniEVANGÉLICA com o MediTrack, e pelo desenvolvimento na Fábrica de Tecnologias Turing (FTT).",
+
+      fullDescription: `É com imensa honra e satisfação que recebo dois reconhecimentos no III Prêmio Schaeffer de Excelência Tecnológica. As homenagens reconhecem meu trabalho 
+      como desenvolvedor na Fábrica de Tecnologias Turing (FTT) e minha conquista representando a UniEVANGÉLICA com o projeto MediTrack, do qual também faço parte como desenvolvedor.
+      Agradeço à Universidade Evangélica de Goiás - UniEVANGÉLICA, aos professores e a todos que contribuem para minha formação. Recebo esses reconhecimentos com muita gratidão e 
+      motivação para continuar aprendendo, evoluindo e buscando a excelência e a inovação.
+      “Pois dele, por ele e para ele são todas as coisas. A ele seja a glória para sempre! Amém.”`
+    },
+
   ];
 
   function handleOpenModal(achievement) {
