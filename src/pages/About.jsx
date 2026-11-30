@@ -101,7 +101,7 @@ export default function About({ isSidebarOpen, setIsSidebarOpen, setHighlightCon
               <div className="education-item">
                 <h4>Engenharia de Software</h4>
                 <p className="institution">Instituição : Universidade Evangélica de Goiás - UniEVANGÉLICA</p>
-                <p className="period">5º Período - Presente</p>
+                <p className="period">6º Período - Presente</p>
                 <p className="year">Ano = 2024 - 2027</p>
               </div>
             </section>

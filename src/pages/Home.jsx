@@ -72,7 +72,7 @@ export default function Home() {
               </button>
 
                <a
-                href="/cv/Currículo Atualizado - Thiago.pdf"
+                href="/cv/Segue em anexo o meu currículo.pdf"
                     download
                     className="button-secondary button-download"
                 >
