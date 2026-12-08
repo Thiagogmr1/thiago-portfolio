@@ -81,6 +81,16 @@ export default function Achievements() {
       “Pois dele, por ele e para ele são todas as coisas. A ele seja a glória para sempre! Amém.”`
     },
 
+        {
+      image: "/photos/ELEVE.png",
+      title: "Vencedor do ELEVE 2026 (Hub Goiás/SECTI-GO)",
+      description: "Conquista do 4º lugar e premiação em dinheiro na Trilha de Ideação do ELEVE 2026 com a startup MediTrack, em iniciativa voltada ao empreendedorismo feminino celebrada durante o GO.IA Fest, no Hub Goiás.",
+
+      fullDescription: `Alcançamos mais um importante reconhecimento com a MediTrack ao conquistarmos o 4º lugar na Trilha de Ideação do ELEVE 2026, garantindo também uma premiação em dinheiro. Voltada ao fortalecimento do empreendedorismo 
+      feminino, a iniciativa teve nossa startup representada pelas integrantes Ana Luiza e Lara ao longo da capacitação, contribuindo diretamente para o projeto. O resultado foi celebrado durante o GO.IA Fest, no Hub Goiás, com a presença 
+      de diversas autoridades, entre elas o governador de Goiás, Daniel Vilela. É muito gratificante ver nossa startup crescer, e seguimos dedicados a aproximar a tecnologia da medicina para transformar a saúde e a vida das pessoas.”`
+    },
+
   ];
 
   function handleOpenModal(achievement) {
